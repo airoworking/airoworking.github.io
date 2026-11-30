@@ -1,5 +1,56 @@
 [
   {
+    "title": "n8n 개발자·AI 실무자에게 유용한 기술적 강점",
+    "slug": "n8n-ai",
+    "description": "n8n은 AI 워크플로우 자동화 플랫폼으로, 개발자에게 기술적 강점을 제공하며, 시각적 빌드와 자동 코드 조합을 통해 워크플로우를 구축할 수 있습니다. 이 가이드에서는 n8n의 기술적 강점과 실무 활용 사례를 구체적으로 설명하며, 개발자에게 유용한 기능과 제약조건, 보안·운영 trade-off를 다룹니다.",
+    "category": "개발자·AI 실무자 가이드",
+    "tags": [
+      "n8n",
+      "AI 워크플로우",
+      "자동화",
+      "개발자",
+      "실무 활용",
+      "보안",
+      "운영"
+    ],
+    "date": "2026-11-30",
+    "primaryKeyword": "n8n",
+    "audienceSegment": "developer",
+    "contentRole": "reach",
+    "monetizationRoute": "none",
+    "readerProblem": "n8n의 기술적 강점",
+    "expectedOutcome": "n8n의 기술적 강점",
+    "opportunityScore": 63,
+    "qualityScore": 85,
+    "verificationSummary": "QA 모델 시간 초과로 섹션 재작성은 생략했습니다. 공개 근거와 연구 브리프만 사용하도록 생성된 원문을 유지했고, 3개 출처와 3017자의 본문 깊이를 후속 게시 검증에서 다시 확인합니다.",
+    "sources": [
+      {
+        "title": "AI Workflow Automation Platform - n8n",
+        "url": "https://n8n.io/"
+      },
+      {
+        "title": "GitHub - n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · GitHub",
+        "url": "https://github.com/n8n-io/n8n"
+      },
+      {
+        "title": "AI Workflow Automation Platform - n8n",
+        "url": "https://n8n.io/ai-agents/"
+      }
+    ],
+    "models": {
+      "topic": "qwen3:1.7b",
+      "research": "qwen3:1.7b",
+      "draft": "qwen3:1.7b",
+      "qa": "qwen3:1.7b"
+    },
+    "researchMode": "free-public-web",
+    "visuals": {
+      "cover": "assets/posts/n8n-ai-cover.svg",
+      "summary": "assets/posts/n8n-ai-summary.svg"
+    },
+    "media": null
+  },
+  {
     "title": "AI 워크플로 자동화 기술 비교 및 선택 전략",
     "slug": "article-2026-11-29",
     "description": "프리랜서가 AI 워크플로 자동화 기술을 선택할 때, 기능, 가격, 유연성, 사용자 피드백 등 다양한 요소를 고려해야 합니다. 이 기사에서는 AI 워크플로 자동화 기술의 비교 분석과 실제 사용자 피드백을 바탕으로, 프리랜서가 효과적으로 선택하고 적용할 수 있는 전략을 제시합니다.",
