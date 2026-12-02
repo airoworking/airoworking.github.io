@@ -1,5 +1,59 @@
 [
   {
+    "title": "AI 도구 선택 전략: 목적별 추천 및 선택 포인트",
+    "slug": "article-2026-12-03",
+    "description": "AI 도구 선택 전략을 위한 체계적인 가이드. 목적별 추천 및 선택 포인트를 자세히 설명하여, AI 도구를 효과적으로 활용하는 데 도움을 드립니다.",
+    "category": "AI 도구 선택 전략",
+    "tags": [
+      "AI 도구 선택",
+      "워크로드",
+      "비용 절감",
+      "보안",
+      "성능 최적화",
+      "실전 적용"
+    ],
+    "date": "2026-12-03",
+    "primaryKeyword": "AI 도구 선택 전략",
+    "audienceSegment": "freelancer",
+    "contentRole": "commercial",
+    "monetizationRoute": "none",
+    "readerProblem": "AI 도구 선택 시 실전 적용 전략 및 효율성 비교 필요",
+    "expectedOutcome": "AI 도구 선택 전략 및 실전 적용 가이드 제공",
+    "opportunityScore": 68,
+    "qualityScore": 95,
+    "verificationSummary": "AI 도구 선택 전략을 위한 체계적인 가이드를 제공하며, 목적, 가성비, 사용 편의성, 모델 성능 및 신뢰성을 고려하여 최적의 AI 도구를 선택할 수 있도록 도와줍니다.",
+    "sources": [
+      {
+        "title": "AIツールをどう選ぶ？初心者のための主要AIツール徹底比較・レビュー｜shin-chan ‖ AI活用･自動化の探求者",
+        "url": "https://note.com/shin_chan_ai/n/n32fe26c273e1?hl=ko"
+      },
+      {
+        "title": "[2026년 최신판] AI 도구 비교 완벽 가이드｜목적별 추천 및 선택 포인트｜AI先生",
+        "url": "https://note.com/ai_teacherv/n/nf2c374287b68?hl=ko"
+      },
+      {
+        "title": "OpenAI API Platform Documentation",
+        "url": "https://developers.openai.com/api/docs"
+      },
+      {
+        "title": "문서 처리에 적합한 Azure AI 도구 선택 - Foundry Tools | Microsoft Learn",
+        "url": "https://learn.microsoft.com/ko-kr/azure/ai-services/content-understanding/choosing-right-ai-tool"
+      }
+    ],
+    "models": {
+      "topic": "qwen3:1.7b",
+      "research": "qwen3:1.7b",
+      "draft": "qwen3:1.7b",
+      "qa": "qwen3:1.7b"
+    },
+    "researchMode": "free-public-web",
+    "visuals": {
+      "cover": "assets/posts/article-2026-12-03-cover.svg",
+      "summary": "assets/posts/article-2026-12-03-summary.svg"
+    },
+    "media": null
+  },
+  {
     "title": "AI 워크플로 자동화 기술의 실용적 적용: 소규모 사업가의 실질적 도입 전략",
     "slug": "article-2026-12-01",
     "description": "소규모 사업가들이 AI 워크플로 자동화 기술의 실용적 적용을 고려하지 못하는 이유와, 이를 고려하는 데 필요한 전략적 단계를 명확히 설명합니다. 비용 효율성과 실행 단계를 고려하여 AI 워크플로 자동화를 도입하는 방법을 단계별로 제시합니다.",
