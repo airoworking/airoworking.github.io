@@ -1,5 +1,54 @@
 [
   {
+    "title": "소규모 사업가의 AI 마케팅 암호화폐 기술 활용 전략: 데이터 보안 및 암호화 강화 방법",
+    "slug": "article-2026-12-04",
+    "description": "소규모 사업가들이 AI 마케팅 암호화폐 기술을 활용하여 데이터 보안 및 암호화를 강화하는 방법을 구체적으로 설명합니다. 이 전략은 기술적 제약과 윤리적 고려를 통합하여 실용적 실행이 가능하며, 소규모 사업가들이 데이터 보안을 강화하여 고객 신뢰도를 향상시키는 데 도움을 줍니다.",
+    "category": "AI 마케팅, 데이터 보안, 암호화폐 기술",
+    "tags": [
+      "소규모 사업가",
+      "AI 마케팅",
+      "데이터 보안",
+      "암호화폐 기술",
+      "실용적 전략"
+    ],
+    "date": "2026-12-04",
+    "primaryKeyword": "AI 마케팅 암호화폐 기술",
+    "audienceSegment": "small-business",
+    "contentRole": "commercial",
+    "monetizationRoute": "affiliate",
+    "readerProblem": "소규모 사업가들이 AI 마케팅 암호화폐 기술을 활용하여 데이터 보안 및 암호화를 강화하는 방법",
+    "expectedOutcome": "소규모 사업가들이 AI 마케팅 암호화폐 기술을 활용하여 데이터 보안 및 암호화를 강화",
+    "opportunityScore": 62,
+    "qualityScore": 85,
+    "verificationSummary": "QA 모델 시간 초과로 섹션 재작성은 생략했습니다. 공개 근거와 연구 브리프만 사용하도록 생성된 원문을 유지했고, 3개 출처와 2111자의 본문 깊이를 후속 게시 검증에서 다시 확인합니다.",
+    "sources": [
+      {
+        "title": "\"기존 암호 안전하지 않다\"…AI·양자 '경고' 가상화폐 '출렁' - 머니투데이",
+        "url": "https://www.mt.co.kr/world/2026/12/04/2026120409163370961"
+      },
+      {
+        "title": "AI 보안 우려에 … 비트코인 가격, 2년 만에 최저치 - BBC News 코리아",
+        "url": "https://www.bbc.com/korean/articles/cjdx14kww791o"
+      },
+      {
+        "title": "[2509.07131] SoK: Security and Privacy of AI Agents for Blockchain",
+        "url": "https://arxiv.org/abs/2509.07131"
+      }
+    ],
+    "models": {
+      "topic": "qwen3:1.7b",
+      "research": "qwen3:1.7b",
+      "draft": "qwen3:1.7b",
+      "qa": "qwen3:1.7b"
+    },
+    "researchMode": "free-public-web",
+    "visuals": {
+      "cover": "assets/posts/article-2026-12-04-cover.svg",
+      "summary": "assets/posts/article-2026-12-04-summary.svg"
+    },
+    "media": null
+  },
+  {
     "title": "소규모 사업자가 AI 마케팅 커マン드 센터를 활용해 마케팅 전략을 효율적으로 구축하는 방법",
     "slug": "ai-marketing-command-center",
     "description": "소규모 기업이 AI 마케팅 커マン드 센터를 통해 마케팅 전략을 효율적으로 구축할 수 있는 방법을 탐구하고, 실무 적용 및 도구 비교를 목표로 한 연구를 진행합니다. 이 가이드는 소규모 기업이 AI 도구를 선택할 때의 실질적인 이점과 도구 비교에 대한 구체적인 정보를 제공합니다.",
