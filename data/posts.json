@@ -1,5 +1,58 @@
 [
   {
+    "title": "Sora 워크마크 제거 콘텐츠 제작자에게 필요한 단계와 전략",
+    "slug": "sora-watermark-remover",
+    "description": "Sora 워크마크 제거 기술을 실전 적용하기 위한 가이드를 제공합니다. 소규모 사업가와 콘텐츠 제작자에게 필요한 단계, 전략, 제한 사항, 비용, 시간, 성공 사례 등을 체계적으로 설명합니다.",
+    "category": "콘텐츠 제작자 가이드",
+    "tags": [
+      "Sora 워크마크 제거",
+      "MP4 파일 제거",
+      "소규모 사업가",
+      "콘텐츠 제작자",
+      "AI 도구"
+    ],
+    "date": "2026-12-05",
+    "primaryKeyword": "Sora watermark remover",
+    "audienceSegment": "creator",
+    "contentRole": "commercial",
+    "monetizationRoute": "affiliate",
+    "readerProblem": "MP4 파일의 워크마크를 제거하는 데 필요한 기술",
+    "expectedOutcome": "Sora 워크마크 제거 기술의 실전 적용 가이드",
+    "opportunityScore": 77,
+    "qualityScore": 85,
+    "verificationSummary": "QA 모델 시간 초과로 섹션 재작성은 생략했습니다. 공개 근거와 연구 브리프만 사용하도록 생성된 원문을 유지했고, 4개 출처와 1842자의 본문 깊이를 후속 게시 검증에서 다시 확인합니다.",
+    "sources": [
+      {
+        "title": "HideSlop: Remove AI Labels & Metadata from Any Video",
+        "url": "https://www.topyappers.com/tools/sora-watermark-remover"
+      },
+      {
+        "title": "Sora Watermark Remover",
+        "url": "https://www.sora-watermark-remover.net/"
+      },
+      {
+        "title": "Free Sora Watermark Remover Online",
+        "url": "https://photocat.com/sora-watermark-remover/"
+      },
+      {
+        "title": "Sora Watermark Remover — For Clips You Already Made",
+        "url": "https://www.framecleaner.com/sora-watermark-remover"
+      }
+    ],
+    "models": {
+      "topic": "qwen3:1.7b",
+      "research": "qwen3:1.7b",
+      "draft": "qwen3:1.7b",
+      "qa": "qwen3:1.7b"
+    },
+    "researchMode": "free-public-web",
+    "visuals": {
+      "cover": "assets/posts/sora-watermark-remover-cover.svg",
+      "summary": "assets/posts/sora-watermark-remover-summary.svg"
+    },
+    "media": null
+  },
+  {
     "title": "소규모 사업가의 AI 마케팅 암호화폐 기술 활용 전략: 데이터 보안 및 암호화 강화 방법",
     "slug": "article-2026-12-04",
     "description": "소규모 사업가들이 AI 마케팅 암호화폐 기술을 활용하여 데이터 보안 및 암호화를 강화하는 방법을 구체적으로 설명합니다. 이 전략은 기술적 제약과 윤리적 고려를 통합하여 실용적 실행이 가능하며, 소규모 사업가들이 데이터 보안을 강화하여 고객 신뢰도를 향상시키는 데 도움을 줍니다.",
