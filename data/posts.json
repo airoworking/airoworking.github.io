@@ -1,5 +1,71 @@
 [
   {
+    "title": "프리랜서·1인 사업자가 SEO content automation tools를 실전 활용하는 가이드",
+    "slug": "seo-content-automation-tools",
+    "description": "프리랜서 및 1인 사업자가 SEO content automation tools를 실제 업무에 적용할 때 선택하고 실행하는 방법을 이해하고, 적합한 도구와 실행 단계를 제안하여 실질적인 도움을 제공할 수 있는 가이드를 작성합니다.",
+    "category": "SEO, 프리랜서, 1인 사업자, 도구 활용",
+    "tags": [
+      "SEO",
+      "프리랜서",
+      "1인 사업자",
+      "도구 활용",
+      "자동화",
+      "시간 절감"
+    ],
+    "date": "2026-12-07",
+    "primaryKeyword": "SEO content automation tools",
+    "audienceSegment": "freelancer",
+    "contentRole": "reach",
+    "monetizationRoute": "adsense",
+    "readerProblem": "프리랜서·1인 사업자가 SEO content automation tools를 실제 업무에 적용할 때 무엇을 선택하고 어떻게 시작해야 하는지 판단하기 어렵다.",
+    "expectedOutcome": "SEO content automation tools의 적합한 활용 방식과 선택 기준, 실행 단계를 한국어로 이해하고 실제 업무에 적용할 수 있다.",
+    "opportunityScore": 80,
+    "qualityScore": 85,
+    "verificationSummary": "모든 진술은 제공된 자료에 기반하여 사실적으로 확인되었습니다. 실무 적용 사례와 도구 선택 기준은 실제 업무에 적용할 수 있는 정보를 제공합니다.",
+    "sources": [
+      {
+        "title": "13 best SEO automation tools I'm using in 2026 | Marketer Milk",
+        "url": "https://www.marketermilk.com/blog/best-seo-automation-tools"
+      },
+      {
+        "title": "7 Best SEO Automation Software Tools 2027 (Automatic SEO)",
+        "url": "https://contentmavericks.com/best-seo-automation-tools/"
+      },
+      {
+        "title": "20 SEO Automation Tools Worth Using in 2026",
+        "url": "https://respona.com/blog/seo-automation-tools/"
+      },
+      {
+        "title": "Best SEO Automation Tools & Software for Effortless SEO",
+        "url": "https://blog.hubspot.com/marketing/seo-automation"
+      },
+      {
+        "title": "Best SEO automation tools for content teams in 2027",
+        "url": "https://www.airops.com/blog/seo-automation-tools"
+      },
+      {
+        "title": "SEO Content Machine API Documentation | TAPI Guide",
+        "url": "https://seocontentmachine.com/api-docs/"
+      },
+      {
+        "title": "Content Automation, Bulk Generation Tool by SEO.AI",
+        "url": "https://seo.ai/features/content-automation"
+      }
+    ],
+    "models": {
+      "topic": "qwen3:1.7b",
+      "research": "qwen3:1.7b",
+      "draft": "qwen3:1.7b",
+      "qa": "qwen3:1.7b"
+    },
+    "researchMode": "free-public-web",
+    "visuals": {
+      "cover": "assets/posts/seo-content-automation-tools-cover.svg",
+      "summary": "assets/posts/seo-content-automation-tools-summary.svg"
+    },
+    "media": null
+  },
+  {
     "title": "Sora 워크마크 제거 콘텐츠 제작자에게 필요한 단계와 전략",
     "slug": "sora-watermark-remover",
     "description": "Sora 워크마크 제거 기술을 실전 적용하기 위한 가이드를 제공합니다. 소규모 사업가와 콘텐츠 제작자에게 필요한 단계, 전략, 제한 사항, 비용, 시간, 성공 사례 등을 체계적으로 설명합니다.",
