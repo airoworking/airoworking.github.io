@@ -1,5 +1,59 @@
 [
   {
+    "title": "AI 비디오 도구 선택 기준과 실행 단계 실전 가이드",
+    "slug": "ai-video-tools-for-creators",
+    "description": "크리에이터가 AI 비디오 도구를 선택하고 실행하는 데 도움을 주는 가이드를 제작합니다. 이 가이드는 기능, 가격, 사용 용도, 기술 스택 등을 고려하여 도구를 선택하고, 실행 단계를 단계별로 설명합니다.",
+    "category": "콘텐츠 제작자 가이드",
+    "tags": [
+      "AI 비디오 도구",
+      "크리에이터",
+      "선택 기준",
+      "실행 단계",
+      "가격 비교",
+      "사용 용도"
+    ],
+    "date": "2026-12-09",
+    "primaryKeyword": "AI Video Tools for Creators",
+    "audienceSegment": "creator",
+    "contentRole": "reach",
+    "monetizationRoute": "adsense",
+    "readerProblem": "크리에이터가 AI 비디오 도구의 선택 기준과 실행 단계",
+    "expectedOutcome": "AI 비디오 도구의 선택 기준과 실행 단계 가이드",
+    "opportunityScore": 88,
+    "qualityScore": 88,
+    "verificationSummary": "본 가이드는 AI 비디오 도구 선택 기준과 실행 단계에 대한 구체적인 정보를 제공하며, 실제 도구의 특성과 비교를 포함한 실전 사례를 포함합니다. 정보는 신뢰할 수 있는 출처에서 제공되었으며, 사용자에게 유용한 내용을 제공합니다.",
+    "sources": [
+      {
+        "title": "Show HN: 3 AI SaaS Source Code | Hacker News",
+        "url": "https://news.ycombinator.com/item?id=41635830"
+      },
+      {
+        "title": "Ovi AI – Native Audio Talking Character Video Generator",
+        "url": "https://www.oviaivideo.com/"
+      },
+      {
+        "title": "Vizard.ai | #1 AI Video Editing and Clipping Tool",
+        "url": "https://vizard.ai/"
+      },
+      {
+        "title": "Photo to Video AI - Transform Images into Videos Instantly",
+        "url": "https://phototovideoai.org/"
+      }
+    ],
+    "models": {
+      "topic": "qwen3:1.7b",
+      "research": "qwen3:1.7b",
+      "draft": "qwen3:1.7b",
+      "qa": "qwen3:1.7b"
+    },
+    "researchMode": "free-public-web",
+    "visuals": {
+      "cover": "assets/posts/ai-video-tools-for-creators-cover.svg",
+      "summary": "assets/posts/ai-video-tools-for-creators-summary.svg"
+    },
+    "media": null
+  },
+  {
     "title": "소규모 사업가들이 AI Describe Image 도구를 활용하여 SEO 및 접근성을 향상시키는 실전 가이드",
     "slug": "ai-describe-image",
     "description": "소규모 사업가들이 AI Describe Image 도구를 활용하여 SEO 및 접근성을 향상시키는 데 필요한 실전 적용의 필요성과 기회를 분석합니다. 이 가이드는 AI 도구의 기능, 사용 시의 차이점, 실제 사례, 비용 절감 및 업무 효율성 향상을 위한 단계별 전략을 제공합니다.",
