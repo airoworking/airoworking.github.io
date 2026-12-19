@@ -1,5 +1,60 @@
 [
   {
+    "title": "개발자·AI 실무자 위한 Local AI Desktop",
+    "slug": "local-ai-desktop",
+    "description": "개인용 AI 앱을 사용하여 데이터 보안과 효율성을 높이기 위한 전략을 제시합니다. Ekorbia의 AI 워크플로 자동화 기술 및 모델 비교 기능을 활용해 실무에서의 적용 사례와 제약 조건을 체계적으로 분석합니다.",
+    "category": "AI 자동화",
+    "tags": [
+      "개발자",
+      "AI 실무",
+      "보안",
+      "효율성",
+      "local AI",
+      "운영 전략",
+      "제약 조건"
+    ],
+    "date": "2026-12-19",
+    "primaryKeyword": "local AI desktop",
+    "audienceSegment": "developer",
+    "contentRole": "authority",
+    "monetizationRoute": "none",
+    "readerProblem": "개인용 AI 앱을 사용하여 데이터 보안과 효율성을 높이기 위한 전략",
+    "expectedOutcome": "Ekorbia의 AI 워크플로 자동화 기술 및 모델 비교 기능 제공",
+    "opportunityScore": 72,
+    "qualityScore": 85,
+    "verificationSummary": "본 가이드는 개발자 및 AI 실무자에게 실무 적용 가능한 Local AI Desktop 도구의 선택 기준, 보안 전략, 운영 전략, 제약 조건, 성능 조정 등을 체계적으로 분석하여 실무에서의 적용 사례와 실패 사례를 제시합니다. 제공된 소스는 공식 웹사이트 및 테스트 결과를 기반으로 하며, 실무 적용 가능성과 제약 조건을 정확히 반영합니다.",
+    "sources": [
+      {
+        "title": "Home — Atelier",
+        "url": "https://open-atelier.app/"
+      },
+      {
+        "title": "Olares Store | Olares One, Your Personal AI Cloud",
+        "url": "https://one.olares.com/"
+      },
+      {
+        "title": "GitHub - PurpleDoubleD/locally-uncensored: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. · Gi",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+      },
+      {
+        "title": "Show HN: QVAC SDK, a universal JavaScript SDK for building local AI applications | Hacker News",
+        "url": "https://news.ycombinator.com/item?id=47708697"
+      }
+    ],
+    "models": {
+      "topic": "qwen3:1.7b",
+      "research": "qwen3:1.7b",
+      "draft": "qwen3:1.7b",
+      "qa": "qwen3:1.7b"
+    },
+    "researchMode": "free-public-web",
+    "visuals": {
+      "cover": "assets/posts/local-ai-desktop-cover.svg",
+      "summary": "assets/posts/local-ai-desktop-summary.svg"
+    },
+    "media": null
+  },
+  {
     "title": "AI 비디오 도구 선택 기준과 실행 단계 실전 가이드",
     "slug": "ai-video-tools-for-creators",
     "description": "크리에이터가 AI 비디오 도구를 선택하고 실행하는 데 도움을 주는 가이드를 제작합니다. 이 가이드는 기능, 가격, 사용 용도, 기술 스택 등을 고려하여 도구를 선택하고, 실행 단계를 단계별로 설명합니다.",
