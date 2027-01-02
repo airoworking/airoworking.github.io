@@ -1,5 +1,54 @@
 [
   {
+    "title": "AI 영상 도구 비교 2026: 실전 기준과 비용 효율성 전략",
+    "slug": "ai-video-tools-comparison",
+    "description": "영상 제작자들이 AI 영상 도구를 선택할 때 가장 중요한 실전 기준과 비용 효율성 비교를 위한 데이터와 분석을 제공합니다. 이 글에서는 AI 도구의 기능, 비용, 사용 편의성, 최신 정보 확인 방법, 그리고 선택 전략을 구체적으로 설명합니다.",
+    "category": "AI 도구 비교",
+    "tags": [
+      "AI 영상 도구",
+      "비용 효율성",
+      "실전 기준",
+      "영상 제작자",
+      "도구 비교"
+    ],
+    "date": "2027-01-02",
+    "primaryKeyword": "AI video tools comparison",
+    "audienceSegment": "creator",
+    "contentRole": "commercial",
+    "monetizationRoute": "adsense",
+    "readerProblem": "영상 제작자들이 AI 영상 도구를 선택할 때의 실전 기준과 비용 효율성 비교",
+    "expectedOutcome": "AI 영상 도구의 실전 적용 전략 및 선택 기준 제공",
+    "opportunityScore": 74,
+    "qualityScore": 85,
+    "verificationSummary": "AI 도구 비교 데이터와 분석은 FindAIVideo, Hacker News, Promptma AI 등에서 확인 가능하며, 실전 기준과 비용 효율성 비교에 대한 구체적인 정보가 제공되었습니다.",
+    "sources": [
+      {
+        "title": "AI Video Tools for Creators – Compare 48 Tools | FindAIVideo",
+        "url": "https://findaivideo.com/"
+      },
+      {
+        "title": "Ask HN: Is there an AI subscription plan comparison tool that's always updated? | Hacker News",
+        "url": "https://news.ycombinator.com/item?id=46388007"
+      },
+      {
+        "title": "Show HN: Promptma AI – A better UX to use Together AI for prompt engineering",
+        "url": "https://www.promptma.ai/"
+      }
+    ],
+    "models": {
+      "topic": "qwen3:1.7b",
+      "research": "qwen3:1.7b",
+      "draft": "qwen3:1.7b",
+      "qa": "qwen3:1.7b"
+    },
+    "researchMode": "free-public-web",
+    "visuals": {
+      "cover": "assets/posts/ai-video-tools-comparison-cover.svg",
+      "summary": "assets/posts/ai-video-tools-comparison-summary.svg"
+    },
+    "media": null
+  },
+  {
     "title": "소규모 사업가의 AI 워크플로 자동화 기술 선택 가이드",
     "slug": "ai-workflow-automation-for-small-businesses",
     "description": "소규모 사업가가 AI 워크플로 자동화 기술을 선택하고 적용하여 비용 절감 및 효율성 향상의 실전 가이드를 찾기 위해, 주요 기술, 비교 기준, 그리고 실용적 접근법을 분석합니다.",
